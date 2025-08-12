@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/myapp
+    driver-class-name: org.postgresql.Driver
+    username: myuser
+    password: secret
+  jooq:
+    sql-dialect: POSTGRES
+liquibase:
+  enabled: true
+  change-log: classpath:/db/changelog/db.changelog-master.yaml
